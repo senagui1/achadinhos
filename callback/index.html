@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>Autorização do TikTok</title></head><body><header><h1>A Casa dos Achadinhos</h1><p>Autorização do TikTok</p><nav><a href="../">Início</a><a href="../termos.html">Termos de Uso</a><a href="../privacidade.html">Privacidade</a></nav></header><main>
+<div id="ok" hidden>
+<h2>✅ Autorização recebida</h2>
+<p>Copie o código abaixo e cole no chat com o Claude. Ele vale por poucos minutos.</p>
+<div class="box"><code id="code"></code></div>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('code').textContent).then(()=>{this.textContent='Copiado!'})">Copiar código</button></p>
+</div>
+<div id="err" hidden><h2>⚠️ Não foi possível autorizar</h2><div class="box" id="msg"></div></div>
+<div id="none"><p>Esta página recebe o retorno do login do TikTok. Nenhum código foi recebido.</p></div>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('code')){document.getElementById('none').hidden=true;document.getElementById('ok').hidden=false;document.getElementById('code').textContent=q.get('code');}
+else if(q.get('error')){document.getElementById('none').hidden=true;document.getElementById('err').hidden=false;document.getElementById('msg').textContent=q.get('error')+': '+(q.get('error_description')||'');}
+</script>
+</main><footer>© 2026 A Casa dos Achadinhos</footer></body></html>
