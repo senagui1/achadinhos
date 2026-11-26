@@ -13,3 +13,5 @@ buffer.py
 cloudinary-config.json
 cloudinary-config.exemplo.json
 .DS_Store
+historico/
+*.env
