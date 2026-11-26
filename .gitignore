@@ -7,3 +7,9 @@ config.exemplo.json
 tokens.json
 .state
 videos/
+buffer-config.json
+buffer.py
+.midia-registro.json
+cloudinary-config.json
+cloudinary-config.exemplo.json
+.DS_Store
